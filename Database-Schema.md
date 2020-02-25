@@ -1,6 +1,6 @@
 Schema: 
 
-# Users
+## users
 |      Column     |   Type   |  Constraints  |
 |:---------------:|:--------:|:-------------:|
 | username        | string   | null: false   |
