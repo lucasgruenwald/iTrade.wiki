@@ -12,3 +12,37 @@ Rough Schema:
 | current_balance | float    | not null                  |
 | available_cash  | float    | not null                  |
 | created_date    | datetime | not null                  |
+
+
+## holdings
+| ﻿Column        | Type    | Constraints           |
+|---------------|---------|-----------------------|
+| id            | integer | not null, primary key |
+| user_id       | integer | not null              |
+| stock_ticker  | string  | not null              |
+| share_count   | float   | not null              |
+| crypto        | boolean | not null              |
+
+
+## watchings 
+| ﻿Column        | Type    | Constraints           |
+|---------------|---------|-----------------------|
+|               |         |                       |
+|               |         |                       |
+|               |         |                       |
+
+
+## companies
+| ﻿Column        | Type    | Constraints           |
+|---------------|---------|-----------------------|
+|               |         |                       |
+|               |         |                       |
+|               |         |                       |
+
+
+## activities
+| ﻿Column        | Type    | Constraints           |
+|---------------|---------|-----------------------|
+|               |         |                       |
+|               |         |                       |
+|               |         |                       |
