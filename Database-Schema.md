@@ -12,37 +12,55 @@ Rough Schema:
 | current_balance | float    | not null                  |
 | available_cash  | float    | not null                  |
 | created_date    | datetime | not null                  |
+has many: holdings
+has many: watchings
+has many: activities
 
 
 ## holdings
 | ﻿Column        | Type    | Constraints           |
 |---------------|---------|-----------------------|
 | id            | integer | not null, primary key |
-| user_id       | integer | not null              |
-| stock_ticker  | string  | not null              |
+| user_id       | integer | not null, foreign key |
+| stock_ticker  | string  | not null, foreign key |
 | share_count   | float   | not null              |
 | crypto        | boolean | not null              |
+belongs to: user
+belongs to: company
 
 
 ## watchings 
 | ﻿Column        | Type    | Constraints           |
 |---------------|---------|-----------------------|
-|               |         |                       |
-|               |         |                       |
-|               |         |                       |
+| id            | integer | not null, primary key |
+| user_id       | integer | not null, foreign key |
+| stock_ticker  | string  | not null, foreign key |
+| crypto        | boolean | not null              |
+belongs to: user
+belongs to: company 
 
 
 ## companies
-| ﻿Column        | Type    | Constraints           |
-|---------------|---------|-----------------------|
-|               |         |                       |
-|               |         |                       |
-|               |         |                       |
-
+| ﻿Column         | Type    | Constraints           |
+|----------------|---------|-----------------------|
+| id             | integer | not null, primary key |
+| stock_ticker   | string  | not null              |
+| name           | string  | not null              |
+| current_price  | float   | not null              |
+| last_day_price | float   | not null              |
+has many: holdings
+has many: watchings
+has many: activities
 
 ## activities
-| ﻿Column        | Type    | Constraints           |
-|---------------|---------|-----------------------|
-|               |         |                       |
-|               |         |                       |
-|               |         |                       |
+| ﻿column           | Type     | Constraints           |
+|------------------|----------|-----------------------|
+| id               | integer  | not null, primary key |
+| user_id          | integer  | not null, foreign key |
+| stock_ticker     | string   | not null, foreign key |
+| purchase         | boolean  | not null              |
+| num_shares       | float    | not null              |
+| average_price    | float    | not null              |
+| transaction_date | datetime | not null              |
+belongs to :user
+belongs to :company
