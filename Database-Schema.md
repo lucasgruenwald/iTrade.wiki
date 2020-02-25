@@ -2,7 +2,7 @@ Rough Schema:
 
 ## users
 |      Column     |   Type   |    Constraints            |
-|:---------------:|:--------:|:-------------------------:|
+|-----------------|----------|---------------------------|
 | id              | integer  | not null, primary key     |
 | email           | string   | not null, unique          |
 | password_digest | string   | not null                  |
