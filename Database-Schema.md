@@ -8,7 +8,7 @@ Rough Schema:
 | id              | integer  | not null, primary key     |
 | email           | string   | not null, unique          |
 | password_digest | string   | not null                  |
-| session_token   | string   | not null, indexed, unique |
+| session_token   | string   | not null, unique |
 | f_name          | string   | not null                  |
 | l_name          | string   | not null                  |
 | current_balance | float    | not null                  |
