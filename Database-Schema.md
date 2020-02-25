@@ -12,9 +12,9 @@ Rough Schema:
 | current_balance | float    | not null                  |
 | available_cash  | float    | not null                  |
 | created_date    | datetime | not null                  |
-has many: holdings
-has many: watchings
-has many: activities
+### has many: holdings
+### has many: watchings
+### has many: activities
 
 
 ## holdings
@@ -25,8 +25,8 @@ has many: activities
 | stock_ticker  | string  | not null, foreign key |
 | share_count   | float   | not null              |
 | crypto        | boolean | not null              |
-belongs to: user
-belongs to: company
+### belongs to: user
+### belongs to: company
 
 
 ## watchings 
@@ -36,8 +36,8 @@ belongs to: company
 | user_id       | integer | not null, foreign key |
 | stock_ticker  | string  | not null, foreign key |
 | crypto        | boolean | not null              |
-belongs to: user
-belongs to: company 
+### belongs to: user
+### belongs to: company 
 
 
 ## companies
@@ -48,9 +48,10 @@ belongs to: company
 | name           | string  | not null              |
 | current_price  | float   | not null              |
 | last_day_price | float   | not null              |
-has many: holdings
-has many: watchings
-has many: activities
+### has many: holdings
+### has many: watchings
+### has many: activities
+
 
 ## activities
 | ﻿column           | Type     | Constraints           |
@@ -62,5 +63,5 @@ has many: activities
 | num_shares       | float    | not null              |
 | average_price    | float    | not null              |
 | transaction_date | datetime | not null              |
-belongs to :user
-belongs to :company
+### belongs to :user
+### belongs to :company
