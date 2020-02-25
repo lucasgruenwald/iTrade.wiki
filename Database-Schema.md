@@ -1,4 +1,4 @@
-Schema: 
+Rough Schema: 
 
 ## users
 |      Column     |   Type   |    Constraints            |
