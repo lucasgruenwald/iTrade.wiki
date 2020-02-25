@@ -3,7 +3,7 @@ Rough Schema:
 
 
 ## users
-|      Column     |   Type   |    Constraints            |
+|      Column     |   Type   | Details                   |
 |-----------------|----------|---------------------------|
 | id              | integer  | not null, primary key     |
 | email           | string   | not null, unique          |
@@ -20,7 +20,7 @@ Rough Schema:
 
 
 ## holdings
-| ﻿Column        | Type    | Constraints           |
+| ﻿Column        | Type    | Details               |
 |---------------|---------|-----------------------|
 | id            | integer | not null, primary key |
 | user_id       | integer | not null, foreign key |
@@ -32,7 +32,7 @@ Rough Schema:
 
 
 ## watchings 
-| ﻿Column        | Type    | Constraints           |
+| ﻿Column        | Type    | Details               |
 |---------------|---------|-----------------------|
 | id            | integer | not null, primary key |
 | user_id       | integer | not null, foreign key |
@@ -43,7 +43,7 @@ Rough Schema:
 
 
 ## companies
-| ﻿Column         | Type    | Constraints           |
+| ﻿Column         | Type    | Details               |
 |----------------|---------|-----------------------|
 | id             | integer | not null, primary key |
 | stock_ticker   | string  | not null              |
@@ -56,7 +56,7 @@ Rough Schema:
 
 
 ## activities
-| ﻿column           | Type     | Constraints           |
+| ﻿column           | Type     | Details               |
 |------------------|----------|-----------------------|
 | id               | integer  | not null, primary key |
 | user_id          | integer  | not null, foreign key |
