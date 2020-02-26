@@ -43,8 +43,7 @@ Rough Schema:
 ## companies
 | ﻿Column         | Type    | Details               |
 |----------------|---------|-----------------------|
-| id             | integer | not null, primary key |
-| stock_ticker   | string  | not null              |
+| stock_ticker   | string  | not null, primary key |
 | name           | string  | not null              |
 | current_price  | float   | not null              |
 | last_day_price | float   | not null              |
