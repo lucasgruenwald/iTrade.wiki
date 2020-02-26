@@ -25,8 +25,7 @@ Rough Schema:
 | id            | integer | not null, primary key |
 | user_id       | integer | not null, foreign key |
 | stock_ticker  | string  | not null, foreign key |
-| share_count   | float   | not null              |
-| crypto        | boolean | not null              |
+| share_count   | integer | not null              |
         belongs to: user
         belongs to: company
 
@@ -37,7 +36,6 @@ Rough Schema:
 | id            | integer | not null, primary key |
 | user_id       | integer | not null, foreign key |
 | stock_ticker  | string  | not null, foreign key |
-| crypto        | boolean | not null              |
         belongs to: user
         belongs to: company 
 
@@ -62,7 +60,7 @@ Rough Schema:
 | user_id          | integer  | not null, foreign key |
 | stock_ticker     | string   | not null, foreign key |
 | purchase         | boolean  | not null              |
-| num_shares       | float    | not null              |
+| num_shares       | integer  | not null              |
 | average_price    | float    | not null              |
 | transaction_date | datetime | not null              |
         belongs to :user
