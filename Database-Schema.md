@@ -1,23 +1,20 @@
-
-Rough Schema: 
-
+# Database Schema:
 
 ## users
 |      Column     |   Type   | Details                   |
 |-----------------|----------|---------------------------|
 | id              | integer  | not null, primary key     |
-| email           | string   | not null, unique          |
+| email           | string   | not null, indexed, unique |
 | password_digest | string   | not null                  |
-| session_token   | string   | not null, unique |
+| session_token   | string   | not null, indexed, unique |
 | first_name      | string   | not null                  |
 | last_name       | string   | not null                  |
 | current_balance | float    | not null                  |
 | available_cash  | float    | not null                  |
 | created_date    | datetime | not null                  |
-        has many: holdings
-        has many: watchings
-        has many: activities
-
+        index on email, unique: true
+        index on session_token, unique: true
+  
 
 ## holdings
 | ﻿Column        | Type    | Details               |
@@ -26,8 +23,8 @@ Rough Schema:
 | user_id       | integer | not null, foreign key |
 | stock_ticker  | string  | not null, foreign key |
 | share_count   | integer | not null              |
-        belongs to: user
-        belongs to: company
+        user_id references users
+        stock_ticker references companies
 
 
 ## watchings 
@@ -36,20 +33,8 @@ Rough Schema:
 | id            | integer | not null, primary key |
 | user_id       | integer | not null, foreign key |
 | stock_ticker  | string  | not null, foreign key |
-        belongs to: user
-        belongs to: company 
-
-
-## companies
-| ﻿Column         | Type    | Details               |
-|----------------|---------|-----------------------|
-| stock_ticker   | string  | not null, primary key |
-| name           | string  | not null              |
-| current_price  | float   | not null              |
-| last_day_price | float   | not null              |
-        has many: holdings
-        has many: watchings
-        has many: activities
+        user_id references users
+        stock_ticker references companies
 
 
 ## activities
@@ -62,5 +47,15 @@ Rough Schema:
 | num_shares       | integer  | not null              |
 | average_price    | float    | not null              |
 | transaction_date | datetime | not null              |
-        belongs to :user
-        belongs to :company
+        user_id references users
+        stock_ticker references companies
+
+
+## companies
+| ﻿Column         | Type    | Details                       |
+|----------------|---------|-------------------------------|
+| stock_ticker   | string  | not null, unique, primary key |
+| name           | string  | not null                      |
+| current_price  | float   | not null                      |
+| last_day_price | float   | not null                      |
+  
