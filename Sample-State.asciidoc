@@ -7,41 +7,41 @@
     },
     holdings: {
       12: {
-        user_id: 10,
+        userId: 10,
         symbol: "SPCE",
-        share_count: 2000
+        shareCount: 2000
       },
       239: {
-        user_id: 10,
+        userId: 10,
         symbol: "WORK",
-        share_count: 1900
+        shareCount: 1900
       },
     },
     watchings: {
       37: {
-        user_id: 10,
+        userId: 10,
         symbol: "FB",
       },
     },
     activities: {
       9002: {
         id: 9002,
-        number_shares: 100,
-        user_id: 10,
-        stock_ticker: 'WORK',
+        shareCount: 100,
+        userId: 10,
+        stockTicker: 'WORK',
         purchase: false
       },
     },
     companies: {
       241: {
-        stock_ticker: 'NVDA',
+        stockTicker: 'NVDA',
         name: Nvidia Corporation
-        current_price: 290.12,
+        currentPrice: 290.12,
       },
       199: {
-        stock_ticker: 'ILMN',
+        stockTicker: 'ILMN',
         name: Illumina, Inc.
-        current_price: 302.81
+        currentPrice: 302.81
       },
     },
   },
