@@ -2,7 +2,10 @@
     users: {
       2: {
         id: 10,
-        email: "chamath@socialcapital.com",  
+        email: "chamath@socialcapital.com",
+        firstName: Chamath,
+        lastName: Palihapitiya,
+        buyingPower: 80790400
       },
     },
     holdings: {
@@ -29,6 +32,7 @@
         shareCount: 100,
         userId: 10,
         stockTicker: 'WORK',
+        avgPrice: 31.17
         purchase: false
       },
     },
