@@ -13,15 +13,15 @@
 * DELETE - /api/session - log out 
 
 ### transactions
-* GET - /api/transactions - view trade history (filtered)
+* GET - /api/users/:user_id/transactions - view trade history (filtered)
 * POST - /api/transactions - trade stock
 
 ### holdings
-* GET - api/holdings - show user's portfolio 
+* GET - api/users/:user_id/holdings - show user's portfolio 
  
 ### watchings
-* GET - /api/watchings - view watchlist (filtered)
-* POST - /api/watchings - add to watchlist
+* GET - /api/users/:user_id/watchings - view watchlist (filtered)
+* POST - /api/users/:user_id/watchings - add to watchlist
 * DELETE - /api/watchings/:stock_ticker - remove from watchlist
  
 ### companies
