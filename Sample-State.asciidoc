@@ -1,73 +1,45 @@
   entities: {
     users: {
-      1: {
-        id: 4,
-        email: "bmadoff@pyramid.com",        
-      },
       2: {
         id: 10,
         email: "chamath@socialcapital.com",  
       },
-      3: {
-        id: 420,
-        email: "elon@spacex.com"
-      }
     },
     holdings: {
       12: {
         user_id: 10,
         symbol: "SPCE",
-        share_count: 100000
+        share_count: 2000
       },
       239: {
         user_id: 10,
         symbol: "WORK",
-        share_count: 150000
+        share_count: 1900
       },
-      82: {
-        user_id: 92,
-        symbol: "GOOG",
-        share_count: 50
-      },
-      951: {
-        user_id: 420,
-        symbol: "TSLA"
-        share_count: 50000
-      }
+
     },
     watchings: {
-      909: {
-        user_id: 4,
-        symbol: "ENRN",
-      },
-      239: {
-        user_id: 420,
-        symbol: "FSLR",
+      37: {
+        user_id: 10,
+        symbol: "FB",
       },
     },
     activities: {
-      1: {
-        id: 1,
-        number_shares: 500,
-        user_id: 1,
-        stock_ticker: 'FB',
-        purchase: true
-      },
-      90: {
-        id: 90,
-        number_shares: 150,
-        user_id: 12,
-        stock_ticker: 'AMZN',
+      9002: {
+        id: 9002,
+        number_shares: 100,
+        user_id: 10,
+        stock_ticker: 'WORK',
         purchase: false
       },
     },
     companies: {
-      1: {
+      241: {
         stock_ticker: 'NVDA',
         name: Nvidia Corporation
         current_price: 290.12,
       },
-      2: {
+      199: {
         stock_ticker: 'ILMN',
         name: Illumina, Inc.
         current_price: 302.81
@@ -75,13 +47,9 @@
     },
   },
 
-  ui: {
-    loading: true/false
-  },
-
   errors: {
     login: ["Incorrect email/password"],
   },
 
-  session: { currentUserId: 602 }
+  session: { currentUserId: 10 }
 }
