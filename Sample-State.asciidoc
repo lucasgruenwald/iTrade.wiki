@@ -16,7 +16,6 @@
         symbol: "WORK",
         share_count: 1900
       },
-
     },
     watchings: {
       37: {
