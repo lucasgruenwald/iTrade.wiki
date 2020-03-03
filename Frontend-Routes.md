@@ -16,13 +16,11 @@ Components within main component:
    * SessionForm
 * /profile 
    * graph of portfolio growth
-   * list of personal holdings 
-   * list of personal watchings 
+   * list of personal data (holdings/watchings)
    * list of relevant news articles
 * /:stockId
    * graph of stock growth
-   * details on personal holding (if any)
-   * list of any personal transactions
+   * personal data (holdings, history) 
    * list of relevant news articles
 
 
