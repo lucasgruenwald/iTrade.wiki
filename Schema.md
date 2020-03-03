@@ -56,6 +56,3 @@
 |----------------|---------|-------------------------------|
 | stock_ticker   | string  | not null, unique, primary key |
 | name           | string  | not null                      |
-| current_price  | float   | not null                      |
-| last_day_price | float   | not null                      |
-  
